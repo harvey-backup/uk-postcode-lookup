@@ -1,0 +1,22 @@
+{
+  "actorSpecification": 1,
+  "name": "uk-postcode-lookup",
+  "title": "UK Postcode Lookup",
+  "description": "Validate and enrich UK postcodes. Returns location data: region, admin district, parish, latitude/longitude, and outward codes. Uses the free Postcodes.io API. Handy for address validation, location data, and geo-tagging content.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "../input_schema.json",
+  "output": {
+    "actorOutputSchemaVersion": 1,
+    "title": "Postcode Data",
+    "description": "Validated postcode information with location details",
+    "properties": {
+      "results": {
+        "title": "Postcode Results",
+        "type": "string",
+        "description": "Postcode validation and location data for each query",
+        "template": "{{dataset}}"
+      }
+    }
+  }
+}

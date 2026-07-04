@@ -1,0 +1,29 @@
+{
+  "title": "UK Postcode Lookup",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "postcodes": {
+      "title": "Postcodes",
+      "type": "array",
+      "description": "List of UK postcodes to look up (e.g. SW1A 1AA)",
+      "editor": "stringList",
+      "items": {"type": "string"},
+      "prefill": ["SW1A 1AA", "EC2R 8AH"]
+    },
+    "outcodes": {
+      "title": "Outward Codes",
+      "type": "array",
+      "description": "List of outward codes (postcode area without the last part, e.g. SW1A)",
+      "editor": "stringList",
+      "items": {"type": "string"}
+    },
+    "bulk": {
+      "title": "Bulk Mode",
+      "type": "boolean",
+      "description": "Use bulk API for faster lookups when checking many postcodes",
+      "default": false
+    }
+  },
+  "required": []
+}
